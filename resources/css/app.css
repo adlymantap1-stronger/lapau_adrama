@@ -1,0 +1,78 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source "../**/*.blade.php";
+@source "../**/*.js";
+@source "../**/*.vue";
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-primary: #8B1E1E;
+    --color-primary-dark: #6B1616;
+    --color-primary-light: #A52626;
+    --color-secondary: #D4A017;
+    --color-secondary-light: #E0B030;
+    --color-secondary-dark: #B88914;
+    --color-dark-brown: #4A2C2A;
+    --color-dark-brown-light: #6B3F3A;
+    --color-cream: #F8F5F0;
+    --color-cream-dark: #EDE8DF;
+    --color-text: #1F2937;
+    --color-text-light: #6B7280;
+
+    --animate-fade-up: fade-up 0.7s ease-out forwards;
+    --animate-fade-in: fade-in 0.8s ease-out forwards;
+    --animate-slide-up: slide-up 0.6s ease-out forwards;
+    --animate-scale-in: scale-in 0.5s ease-out forwards;
+
+    @keyframes fade-up {
+        0% { opacity: 0; transform: translateY(30px); }
+        100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fade-in {
+        0% { opacity: 0; }
+        100% { opacity: 1; }
+    }
+    @keyframes slide-up {
+        0% { opacity: 0; transform: translateY(60px); }
+        100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes scale-in {
+        0% { opacity: 0; transform: scale(0.95); }
+        100% { opacity: 1; transform: scale(1); }
+    }
+}
+
+.songket-border {
+    background-image: repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 4px,
+        rgba(212, 160, 23, 0.15) 4px,
+        rgba(212, 160, 23, 0.15) 8px
+    );
+}
+
+.songket-border-dark {
+    background-image: repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 4px,
+        rgba(212, 160, 23, 0.3) 4px,
+        rgba(212, 160, 23, 0.3) 8px
+    );
+}
+
+.minang-pattern {
+    background-image:
+        radial-gradient(circle at 20% 50%, rgba(139, 30, 30, 0.03) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(212, 160, 23, 0.03) 0%, transparent 50%);
+}
+
+.minang-pattern-dark {
+    background-image:
+        radial-gradient(circle at 20% 50%, rgba(139, 30, 30, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(212, 160, 23, 0.05) 0%, transparent 50%);
+}
